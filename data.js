@@ -34,7 +34,7 @@ const PORTFOLIO = {
     {
       role: "Software Trainee",
       company: "Purview India Consulting and Services LLP",
-      period: "2024",
+      period: "2025",
       location: "Hyderabad, India",
       description: "Developed a Computer Vision system using Python and OpenCV to automate warehouse box counting. <a href='assets/images/internships/purview_letter.pdf' target='_blank' style='color: var(--accent); text-decoration: underline;'>View Completion Letter</a>",
       tech: ["Python", "OpenCV", "Computer Vision"]
@@ -50,7 +50,7 @@ const PORTFOLIO = {
     {
       role: "Intern",
       company: "TechOptima Private Ltd.",
-      period: "2025",
+      period: "2024",
       location: "Hyderabad, India",
       description: "Worked on projects focusing on Conversational AI using Vector DB, NLU, and ChatGPT for text summarization. <a href='assets/images/internships/techoptima_letter.pdf' target='_blank' style='color: var(--accent); text-decoration: underline;'>View Completion Letter</a>",
       tech: ["Conversational AI", "Vector DB", "NLU", "ChatGPT"]
